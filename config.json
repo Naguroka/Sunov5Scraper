@@ -1,0 +1,7 @@
+{
+  "instances": 10,
+  "songs_per_genre": 300,
+  "headless": false,
+  "mute_audio": true,
+  "output_dir": "scraped_songs"
+}
